@@ -17,10 +17,6 @@ jobs:
       - name: List files
         run: ls 
 
-      - name: Read README
-        run: |
-          if [ -f README.md ]; then
-            cat README.md
-          else
-            echo "README.md not found!"
-          fi
+      - name: Read file
+        run: cat  README.md 
+         
