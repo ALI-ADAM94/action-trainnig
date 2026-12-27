@@ -15,7 +15,7 @@ jobs:
         run: echo "My First GitHub Actions Job"
 
       - name: List files
-        run: ls -la
+        run: ls 
 
       - name: Read README
         run: |
