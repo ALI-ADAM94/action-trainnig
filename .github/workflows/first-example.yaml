@@ -5,11 +5,10 @@ jobs:
         runs-on: ubuntu-latest
         steps:
             -name: welcome message
-             run: echo "My First GitHub Actions Job" 
+            run: echo "My First GitHub Actions Job" 
             
             -name: List files
-             run: ls
+            run: ls
 
             -name: read files
-             run: cat README.md
-             
+            run: cat README.md
